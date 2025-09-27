@@ -38,6 +38,9 @@ You can create simple tasks within your notes using checkboxes.
 ```
 Tasks can be checked or unchecked directly in your notes to track progress.
 
+**Coming Soon:** Tasks created in BMTB can be sent to **BMA (BobsiMo Activities)** directly, allowing you to manage your tasks across apps seamlessly. This integration will make it easier to keep your notes and task management connected.
+
+
 ## Feedback & Updates System
 - **Feedback:** Send suggestions directly from the app.
 - **Updates:** Keep BMTB up to date without hassle.
