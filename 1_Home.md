@@ -24,7 +24,7 @@ Follow these steps to get BMTB up and running on your Windows PC.
 ### Installation
 1. Download the latest BMTB installer from the [Releases](https://github.com/Tech-Naija-Rise/thought_book/releases/latest) page.
 2. Run the installer and follow the prompts.
-3. Choose your installation folder (default: `C:\Program Files\BM\BMTB`).
+3. Choose your installation folder (default: `C:\Users\<Username>\AppData\Local\BM\BMTB`).
 4. Once installation completes, launch the app using the desktop shortcut.
 
 ### First Use
